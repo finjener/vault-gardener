@@ -1,0 +1,11 @@
+{
+  "id": "vault-gardener",
+  "name": "Vault Gardener",
+  "version": "1.0.0",
+  "main": "main.js",
+  "minAppVersion": "0.15.0",
+  "description": "Maintains your vault's health: auto-tags notes, manages attachments, cleans orphans, and protects link integrity.",
+  "author": "fs1",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

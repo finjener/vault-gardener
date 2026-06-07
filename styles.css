@@ -1,0 +1,50 @@
+/* CodeHighlighter Component Styles */
+.tokenized-string-setting-control textarea {
+    font-family: var(--font-monospace);
+    font-size: var(--font-ui-smaller);
+    white-space: pre;
+    overflow-wrap: normal;
+    overflow-x: auto;
+}
+
+/* Prism.js Syntax Highlighting for Tokenized Strings */
+.token-stream.custom-attachment-location-tokenized-string .token.string {
+    color: var(--text-accent);
+}
+
+.token-stream.custom-attachment-location-tokenized-string .token.number {
+    color: var(--text-error);
+}
+
+.token-stream.custom-attachment-location-tokenized-string .token.regex {
+    color: var(--text-muted);
+}
+
+.token-stream.custom-attachment-location-tokenized-string .token.entity {
+    color: var(--text-faint);
+}
+
+.token-stream.custom-attachment-location-tokenized-string .token.important {
+    color: var(--text-error);
+    font-weight: bold;
+}
+
+/* Custom Tokens Editor */
+.custom-tokens-setting-control textarea {
+    font-family: var(--font-monospace);
+    font-size: var(--font-ui-smaller);
+    min-height: 150px;
+}
+
+/* Visual Space Indicator */
+.visual-space-indicator {
+    color: var(--text-faint);
+    opacity: 0.5;
+}
+
+/* MultipleText Component */
+.multiple-text-setting-control textarea {
+    font-family: var(--font-monospace);
+    white-space: pre;
+    min-height: 100px;
+}
